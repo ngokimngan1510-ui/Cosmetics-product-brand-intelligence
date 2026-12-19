@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+# Raw source data: keep locally; do not publish by default
+data/raw/*.csv
+# Power BI may contain cached data; commit only if reviewed for sharing
+powerbi/*.pbix

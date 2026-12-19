@@ -1,0 +1,28 @@
+{
+  "input_file": "cosmetics_product_reviews.csv",
+  "input_rows": 61284,
+  "rows_after_processing": 61283,
+  "exact_duplicate_rows_removed": 0,
+  "duplicate_review_ids_removed": 0,
+  "rows_removed_for_missing_or_invalid_rating": 1,
+  "missing_review_text_after_processing": 9,
+  "missing_review_date_after_parsing": 0,
+  "brand_count": 11,
+  "product_count": 292,
+  "sentiment_label_counts": {
+    "positive": 55564,
+    "negative": 4387,
+    "neutral": 1332
+  },
+  "score_formula": "0.70 * text_sentiment_score + 0.30 * normalized_rating_score",
+  "label_thresholds": {
+    "positive_if_greater_than": 0.05,
+    "negative_if_less_than": -0.05,
+    "otherwise": "neutral"
+  },
+  "notes": [
+    "Label thresholds +/-0.05 are assumptions; original thresholds were not specified in the surviving report.",
+    "TextBlob is a general-purpose lexicon method; review language and sarcasm can reduce accuracy.",
+    "Rows without valid 1-5 review_rating are excluded; missing review text is assigned polarity 0."
+  ]
+}
